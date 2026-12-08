@@ -32,7 +32,7 @@
 30. [抽象图形与几何元素](https://colab.research.google.com/drive/1RC5z3KIkYb8QwlFwqEzm_WNpbBcuyDe2)
 31. [动态捕捉与运动瞬间](https://colab.research.google.com/drive/1zpxk3gd7iRFnAQ0mora4iykZlv0sz0qb)
 32. [实验影像与跨界创作](https://colab.research.google.com/drive/1su3X11RYWpi9Po85Hh57LCMV0kV-qEvR)
-
+- [微信垂直文档目录 p2](p2.html)
 ---
 
 *持续整理更新，欢迎收藏备用。*
